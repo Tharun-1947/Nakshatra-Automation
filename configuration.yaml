@@ -1,0 +1,16 @@
+mqtt:
+  sensor:
+    - name: "Tharun Temperature"
+      state_topic: "home/tharun-2025/sensor"
+      value_template: "{{ value_json.temperature }}"
+      unit_of_measurement: "°C"
+
+    - name: "Tharun Humidity"
+      state_topic: "home/tharun-2025/sensor"
+      value_template: "{{ value_json.humidity }}"
+      unit_of_measurement: "%"
+
+    - name: "Tharun Vibration Sensor"
+      state_topic: "home/tharun-2025/sensor"
+      value_template: "{{ value_json.vibration }}"
+      unit_of_measurement: "units"

@@ -1,0 +1,17 @@
+PROJECT SUMMARY — Home Assistant + MQTT + Python Integration Student Name: Tharun
+Register Number: 42111355 MQTT Topic Used: home/tharun-2025/sensor Extra Sensor: Vibration
+Sensor (simulated) 1. Project Overview This project demonstrates how to send sensor data from a
+Python script to a Home Assistant dashboard using the MQTT protocol. Three simulated
+sensors—temperature, humidity, and vibration—send values to Home Assistant in real time. 2.
+Components Used 1. Python script that publishes sensor values. 2. Mosquitto MQTT Broker to
+forward messages. 3. Home Assistant to display real-time sensor data. 3. Workflow of the System 1.
+Python generates sensor values. 2. Values are published to the MQTT topic:
+home/tharun-2025/sensor. 3. Mosquitto broker receives and forwards data. 4. Home Assistant
+subscribes to the topic and updates the dashboard automatically. 4. Steps Followed 1. Installed Home
+Assistant OS. 2. Installed Mosquitto MQTT Broker on Windows. 3. Created the Python MQTT
+publishing script. 4. Added MQTT sensors in configuration.yaml. 5. Restarted Home Assistant and
+added sensors to the dashboard. 6. Verified live updates and recorded demo video. 5. Final Output -
+Real-time working dashboard - Python → MQTT → Home Assistant integration - Unique topic and
+student details included - Video + GitHub + screenshots prepared Final Summary: This project
+demonstrates a complete IoT communication flow, showing the student's ability to integrate Python,
+MQTT, and Home Assistant to create a live sensor monitoring system.
